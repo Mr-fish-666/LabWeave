@@ -1,0 +1,61 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+/Query.sql
+/user.http
+
+# Local environment and private configuration
+.env
+.env.*
+application-local.yml
+application-local.yaml
+application-local.properties
+application-private.yml
+application-private.yaml
+application-private.properties
+*.local.yml
+*.local.yaml
+*.local.properties
+/config/local/
+
+# Logs, operating-system metadata and editor temporary files
+/logs/
+*.log
+*.log.*
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+~$*
