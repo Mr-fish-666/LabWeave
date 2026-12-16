@@ -149,3 +149,7 @@ V3.6.1 最近一次完整回归在独立 MySQL 8.4.13 和兼容 Redis 8.2.13 的
 - [V3.6.1 正式技术设计（Word）](docs/reservation_backend_v3.6.1_technical_design.docx)
 - [V3.6.1 变更记录与历史核对 SQL](docs/reservation_backend_v3.6.1.md)
 - [参观预约取消与重约验收记录](docs/visit-active-registration-validation.md)
+
+## License
+
+本项目采用 [MIT License](LICENSE)。Copyright (c) 2026 Mr-fish-666。
